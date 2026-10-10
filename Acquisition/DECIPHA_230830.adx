@@ -1,5 +1,5 @@
 <ADXFORMAT version="1.01">
-  <!-- Written 10/10/2026 15:50:58 -->
+  <!-- Written 10/10/2026 10:24:11 -->
   <ADXHEADER>
     <guid>19f28e4c-90d8-4aca-bbb2-b86e27a45e76</guid>
     <flags>0x10000</flags>
@@ -63,7 +63,7 @@
     <ADXDGENTRY gaugetype="1" itemidhash="0xA4D3BFA1" left="90" top="50" right="100" bottom="60" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" alarmhighcolor="0x0000FFFF" />
     <ADXDGENTRY gaugetype="1" itemidhash="0x6E899D7B" left="80" top="50" right="90" bottom="60" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" alarmlowcolor="0x000080FF" alarmhighcolor="0x00C0C0C0" />
     <ADXDGENTRY gaugetype="1" itemidhash="0xC633117F" left="70" top="50" right="80" bottom="60" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" />
-    <ADXDGENTRY gaugetype="1" itemidhash="0xF10969DE" left="60" top="50" right="70" bottom="60" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x0000B4FA" alarmlowcolor="0x00FFFFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xB215CFF5" left="60" top="50" right="70" bottom="60" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x0000B4FA" alarmlowcolor="0x00FFFFFF" />
     <ADXDGENTRY gaugetype="1" itemidhash="0x8EC9F5A8" left="50" top="50" right="60" bottom="60" bkgndcolor="0x00000000" titlecolor="0x00808080" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" />
     <ADXDGENTRY gaugetype="1" itemidhash="0xE4C4D3EE" left="40" top="50" right="50" bottom="60" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" />
     <ADXDGENTRY gaugetype="1" itemidhash="0xE4C4C94E" left="30" top="50" right="40" bottom="60" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" />
@@ -119,7 +119,7 @@
     <plotoutlinecolor>0x00FFFFFF</plotoutlinecolor>
     <titlecolor>0x00FFFFFF</titlecolor>
     <timeaxiscolor>0x00FFFFFF</timeaxiscolor>
-    <entrycount>11</entrycount>
+    <entrycount>10</entrycount>
     <ADXMONSERIES linewidth="5" linetype="1" linecolor="0x00FFFF" axiscolor="0x00FFFF" itemidhash="0x7828AB2A" />
     <ADXMONSERIES linewidth="5" linetype="1" linecolor="0xFF0000" axiscolor="0xFF0000" itemidhash="0x783AEC2A" />
     <ADXMONSERIES linecolor="0xFFFFFF" axiscolor="0xFFFFFF" itemidhash="0xA24EE451" />
@@ -130,7 +130,6 @@
     <ADXMONSERIES linecolor="0x808000" axiscolor="0x808000" itemidhash="0xC6A95E5B" />
     <ADXMONSERIES linecolor="0x00FF00" axiscolor="0x00FF00" itemidhash="0xB193ACAA" />
     <ADXMONSERIES linecolor="0x008080" axiscolor="0x008080" itemidhash="0x490E2911" />
-    <ADXMONSERIES linecolor="0x008000" axiscolor="0x008000" itemidhash="0x1BE334C8" />
   </ADXMONITOR>
 
   <ADXLOOKUPTABLE id="LU_AFR" idhash="0x0C49B4C9" title="LU_AFR">
@@ -9178,7 +9177,7 @@
     </MATH>
   </ADXVALUE>
 
-  <ADXVALUE id="SL_ACCUMULATOR" idhash="0x183E1C10" title="Accumulator 8x">
+  <ADXVALUE id="SL_ACCUMULATOR8" idhash="0x07C38B03" title="Accumulator 8x">
     <parentcmdidhash>0xA20D86D9</parentcmdidhash>
     <packetoffset>0x8D</packetoffset>
     <sizeinbits>16</sizeinbits>
