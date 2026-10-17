@@ -39,3 +39,11 @@ Edit Log for ZXA4_GT_5spd.bin created by TunerPro.
 10/17/2026 16:05:36  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
 10/17/2026 16:06:27  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
 10/17/2026 17:49:10  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 1.200 *BTDC / LOOP (0x4CCD) to 0.600 *BTDC / LOOP (0x2666).
+10/17/2026 18:28:36  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 1000 RPM (0x007D).
+10/17/2026 18:28:59  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 656 RPM (0x0052).
+10/17/2026 18:30:57  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 1.200 *BTDC / LOOP (0x4CCD) to 1.200 *BTDC / LOOP (0x4CCD).
+10/17/2026 18:31:15  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 1.200 *BTDC / LOOP (0x4CCD) to 0.200 *BTDC / LOOP (0x0CCD).
+10/17/2026 18:31:45  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 1.200 *BTDC / LOOP (0x4CCD) to 2.000 *BTDC / LOOP (0x8000).
+10/17/2026 18:31:59  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 1.200 *BTDC / LOOP (0x4CCD) to 0.500 *BTDC / LOOP (0x2000).
+10/17/2026 18:33:24  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 1.200 *BTDC / LOOP (0x4CCD) to 0.600 *BTDC / LOOP (0x2666).
+10/17/2026 18:34:19  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
