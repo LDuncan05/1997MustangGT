@@ -47,3 +47,4 @@ Edit Log for ZXA4_GT_5spd.bin created by TunerPro.
 10/17/2026 18:31:59  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 1.200 *BTDC / LOOP (0x4CCD) to 0.500 *BTDC / LOOP (0x2000).
 10/17/2026 18:33:24  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 1.200 *BTDC / LOOP (0x4CCD) to 0.600 *BTDC / LOOP (0x2666).
 10/17/2026 18:34:19  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
+10/17/2026 18:53:39  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
