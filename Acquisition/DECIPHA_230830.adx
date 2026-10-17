@@ -1,9 +1,9 @@
 <ADXFORMAT version="1.01">
-  <!-- Written 10/16/2026 21:12:26 -->
+  <!-- Written 10/17/2026 16:07:54 -->
   <ADXHEADER>
     <guid>19f28e4c-90d8-4aca-bbb2-b86e27a45e76</guid>
     <flags>0x10000</flags>
-    <objectcount>470</objectcount>
+    <objectcount>471</objectcount>
     <userversion>230830</userversion>
     <author>Decipha</author>
     <desc>Decipha&apos;s Standardized ADX Logging File 1983-2006&#013;&#010;www.EFIDynoTuning.com&#013;&#010;&#013;&#010;FOR QH and SUPERLOGGER LOGGING&#013;&#010;alter &gt;&gt; SL_SendMP&#013;&#010;&#013;&#010;To change from QH to SL&#013;&#010;CC: Configure QH for Payload -&gt; none&#013;&#010;MC: QH_Harvest Data Macro &gt; SL_Harvest&#013;&#010;DC: QH_Disconnect &gt; none&#013;&#010;PC: QH_Disconnect &gt; SL_version fetch&#013;&#010;UC: QH_Config QH for Pay &gt; SL_version</desc>
@@ -85,7 +85,7 @@
     <ADXDGENTRY gaugetype="1" itemidhash="0x24B8E450" left="70" top="30" right="80" bottom="40" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" alarmlowcolor="0x00C0C0C0" alarmhighcolor="0x0000FFFF" />
     <ADXDGENTRY gaugetype="1" itemidhash="0xB6B90B97" left="60" top="30" right="70" bottom="40" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" />
     <ADXDGENTRY gaugetype="1" itemidhash="0xA6061F99" left="50" top="30" right="60" bottom="40" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" />
-    <ADXDGENTRY gaugetype="1" itemidhash="0x710D69B6" left="40" top="30" right="50" bottom="40" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0x411AB23B" left="40" top="30" right="50" bottom="40" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" />
     <ADXDGENTRY gaugetype="1" itemidhash="0xB193ACAA" left="30" top="30" right="40" bottom="40" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" alarmlowcolor="0x000000FF" alarmhighcolor="0x004080FF" />
     <ADXDGENTRY gaugetype="1" itemidhash="0x490E2911" left="10" top="30" right="20" bottom="40" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" alarmlowcolor="0x00FFFFFF" alarmhighcolor="0x00FFFFFF" />
     <ADXDGENTRY gaugetype="1" itemidhash="0xBE395D79" left="0" top="30" right="10" bottom="40" bkgndcolor="0x00000000" titlecolor="0x00C0C0C0" unitscolor="0x00FFFFFF" bordercolor="0x00000000" curvaltxtcolor="0x00FFFFFF" />
@@ -149,17 +149,14 @@
     <plotoutlinecolor>0x00FFFFFF</plotoutlinecolor>
     <titlecolor>0x00FFFFFF</titlecolor>
     <timeaxiscolor>0x00FFFFFF</timeaxiscolor>
-    <entrycount>10</entrycount>
+    <entrycount>7</entrycount>
     <ADXMONSERIES linewidth="3" linetype="2" linecolor="0x0000FF" axiscolor="0x0000FF" itemidhash="0x07F07143" />
     <ADXMONSERIES linecolor="0x00FF00" axiscolor="0x00FF00" itemidhash="0xA6061F99" />
-    <ADXMONSERIES linewidth="5" linetype="4" linecolor="0xFFFFFF" axiscolor="0xFFFFFF" itemidhash="0x8EC9F5A8" />
+    <ADXMONSERIES linewidth="5" linetype="4" linecolor="0xFFFFFF" axiscolor="0xFFFFFF" itemidhash="0x417AF2FB" />
     <ADXMONSERIES linecolor="0xFF00FF" axiscolor="0xFF00FF" itemidhash="0x4DC1AD7E" />
     <ADXMONSERIES linecolor="0x404080" axiscolor="0x404080" itemidhash="0x9AF3C5DD" />
     <ADXMONSERIES linecolor="0x804000" axiscolor="0x804000" itemidhash="0x7EFF6600" />
-    <ADXMONSERIES linecolor="0x4080FF" axiscolor="0x4080FF" itemidhash="0x24B8E450" />
-    <ADXMONSERIES linecolor="0x00FFFF" axiscolor="0x00FFFF" itemidhash="0xC633117F" />
-    <ADXMONSERIES linecolor="0xFFFF00" axiscolor="0xFFFF00" itemidhash="0x4CEB8F3D" />
-    <ADXMONSERIES linecolor="0xC0C0C0" axiscolor="0xC0C0C0" itemidhash="0x04485A13" />
+    <ADXMONSERIES linetype="1" linecolor="0x0080FF" axiscolor="0x0080FF" itemidhash="0xC0C240F4" />
   </ADXMONITOR>
 
   <ADXMACRO id="QH_DMA_READ" idhash="0x5B7EE986" title="QH_DMA_READ" repeatcount="1">
@@ -5755,17 +5752,34 @@
   </ADXVALUE>
 
   <ADXVALUE id="WB_AFR_MTX" idhash="0x411AB23B" title="WB_AFR_MTX">
-    <desc>wideband AFR lamda from MTX-L PLUS sensor&#013;&#010;&#013;&#010;0 V = 7.35 AFR = 0.5 lambda = 0 adcnt&#013;&#010;5 V = 22.39 AFR = 1.523 lambda = 64000 adcnt&#013;&#010;&#013;&#010;&#013;&#010;&#013;&#010;</desc>
+    <desc>wideband lamda from MTX-L PLUS sensor&#013;&#010;&#013;&#010;0 V = 7.35 AFR = 0.5 lambda = 0 adcnt&#013;&#010;5 V = 22.39 AFR = 1.523 lambda = 64000 adcnt&#013;&#010;&#013;&#010;&#013;&#010;&#013;&#010;</desc>
     <flags>0x00000002</flags>
     <units>Lambda</units>
     <packetoffset>0x17</packetoffset>
     <sizeinbits>16</sizeinbits>
-    <range low="7.300000" high="22.400000" />
+    <range low="0.500000" high="1.523000" />
     <alarms low="0.000000" high="255.000000" />
     <digcount>3</digcount>
     <outputtype>3</outputtype>
-    <MATH equation="((X / 12800) * 3.008) + 7.35">
+    <MATH equation="(((X / 12800) * 3.008) + 7.35)/14.7">
       <VAR varID="X" type="native" />
+    </MATH>
+  </ADXVALUE>
+
+  <ADXVALUE id="WB_AFR_ERR" idhash="0x417AF2FB" title="WB_AFR_ERR">
+    <desc>error between measured wb afr and average of commanded lambse1 and lambse2</desc>
+    <flags>0x00000002</flags>
+    <units>AFR err (%)</units>
+    <packetoffset>0x00</packetoffset>
+    <sizeinbits>16</sizeinbits>
+    <range low="-50.000000" high="50.000000" />
+    <alarms low="0.000000" high="255.000000" />
+    <digcount>3</digcount>
+    <outputtype>3</outputtype>
+    <MATH equation="(X/((Y+Z)/2)-1)*100">
+      <VAR varID="X" type="link" linkIDHash="0x411AB23B" />
+      <VAR varID="Y" type="link" linkIDHash="0x960F65FC" />
+      <VAR varID="Z" type="link" linkIDHash="0x960F7F5C" />
     </MATH>
   </ADXVALUE>
 
@@ -6355,7 +6369,7 @@
     <units>lbs/min</units>
     <packetoffset>0x07</packetoffset>
     <sizeinbits>16</sizeinbits>
-    <range low="0.000000" high="64.000000" />
+    <range low="0.000000" high="30.000000" />
     <alarms low="0.250000" high="60.000000" />
     <digcount>3</digcount>
     <outputtype>3</outputtype>
