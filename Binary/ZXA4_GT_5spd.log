@@ -49,3 +49,14 @@ Edit Log for ZXA4_GT_5spd.bin created by TunerPro.
 10/17/2026 18:34:19  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
 10/17/2026 18:53:39  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
 10/17/2026 19:01:03  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
+10/17/2026 19:06:26  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 1000 RPM (0x007D).
+10/17/2026 19:06:45  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 1200 RPM (0x0096).
+10/17/2026 19:06:58  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 656 RPM (0x0052).
+10/17/2026 19:07:18  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 600 RPM (0x004B).
+10/17/2026 19:07:29  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 584 RPM (0x0049).
+10/17/2026 19:07:35  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 552 RPM (0x0045).
+10/17/2026 19:07:58  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 656 RPM (0x0052).
+10/17/2026 19:15:34  Scalar:    ~SPK_FBS_MIN - Idle Spark Min Clip (1 OF 2) changed from 5.00 *BTDC (0x0280) to 2.00 *BTDC (0x0100).
+10/17/2026 19:16:04  Scalar:    ~SPK_FBS_MIN - Idle Spark Min Clip (1 OF 2) changed from 5.00 *BTDC (0x0280) to 0.50 *BTDC (0x0040).
+10/17/2026 19:16:19  Scalar:    ~SPK_FBS_MIN - Idle Spark Min Clip (1 OF 2) changed from 5.00 *BTDC (0x0280) to 0.10 *BTDC (0x000D).
+10/17/2026 19:16:29  Scalar:    ~SPK_FBS_MIN - Idle Spark Min Clip (1 OF 2) changed from 5.00 *BTDC (0x0280) to 5.00 *BTDC (0x0280).
