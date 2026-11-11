@@ -61,3 +61,13 @@ Edit Log for ZXA4_GT_5spd.bin created by TunerPro.
 10/17/2026 19:16:19  Scalar:    ~SPK_FBS_MIN - Idle Spark Min Clip (1 OF 2) changed from 5.00 *BTDC (0x0280) to 0.10 *BTDC (0x000D).
 10/17/2026 19:16:29  Scalar:    ~SPK_FBS_MIN - Idle Spark Min Clip (1 OF 2) changed from 5.00 *BTDC (0x0280) to 5.00 *BTDC (0x0280).
 10/18/2026 11:54:37  Flag:      FADPT_SW - Allow Adaptive Fuel (Early EEC-V Only) changed from Set to Not Set..
+10/18/2026 16:27:33  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 1.000 *BTDC / LOOP (0x4000).
+10/18/2026 16:27:39  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.000 *BTDC / LOOP (0x0000).
+10/18/2026 16:28:02  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.100 *BTDC / LOOP (0x0666).
+10/18/2026 16:28:09  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 2.000 *BTDC / LOOP (0x8000).
+10/18/2026 16:28:16  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.600 *BTDC / LOOP (0x2666).
+10/18/2026 16:28:23  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.000 *BTDC / LOOP (0x0000).
+10/18/2026 16:30:06  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 2.000 *BTDC / LOOP (0x8000).
+10/18/2026 16:30:21  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 1.200 *BTDC / LOOP (0x4CCD).
+10/18/2026 16:30:28  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 1.000 *BTDC / LOOP (0x4000).
+10/18/2026 16:30:35  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.000 *BTDC / LOOP (0x0000).
