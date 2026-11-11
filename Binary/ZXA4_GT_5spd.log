@@ -39,3 +39,5 @@ Edit Log for ZXA4_GT_5spd.bin created by TunerPro.
 10/17/2026 16:05:36  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
 10/17/2026 16:06:27  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
 10/17/2026 17:49:10  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 1.200 *BTDC / LOOP (0x4CCD) to 0.600 *BTDC / LOOP (0x2666).
+11/11/2026 15:50:48  Scalar:    VS_OL_SH - Force OL MPH changed from 127.5 MPH (0xFF) to 0.0 MPH (0x00).
+11/11/2026 15:51:04  Scalar:    VS_OL_CL - Force OL MPH Hyst changed from 127.5 MPH (0xFF) to 0.0 MPH (0x00).
