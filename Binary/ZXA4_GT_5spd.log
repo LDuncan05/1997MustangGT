@@ -41,3 +41,22 @@ Edit Log for ZXA4_GT_5spd.bin created by TunerPro.
 10/17/2026 17:49:10  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 1.200 *BTDC / LOOP (0x4CCD) to 0.600 *BTDC / LOOP (0x2666).
 11/11/2026 15:50:48  Scalar:    VS_OL_SH - Force OL MPH changed from 127.5 MPH (0xFF) to 0.0 MPH (0x00).
 11/11/2026 15:51:04  Scalar:    VS_OL_CL - Force OL MPH Hyst changed from 127.5 MPH (0xFF) to 0.0 MPH (0x00).
+11/11/2026 16:09:36  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
+11/11/2026 16:10:00  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
+11/11/2026 16:10:47  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
+11/11/2026 16:11:20  Function:  SP** MAF Transfer ADCnts AM - FN036I / FN036 changed.
+11/11/2026 16:14:18  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 1.000 *BTDC / LOOP (0x4000).
+11/11/2026 16:14:47  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 1.200 *BTDC / LOOP (0x4CCD).
+11/11/2026 16:15:34  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.400 *BTDC / LOOP (0x199A).
+11/11/2026 16:16:08  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 696 RPM (0x0057).
+11/11/2026 16:16:15  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 1000 RPM (0x007D).
+11/11/2026 16:16:31  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 904 RPM (0x0071).
+11/11/2026 16:16:46  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 800 RPM (0x0064).
+11/11/2026 16:17:00  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 752 RPM (0x005E).
+11/11/2026 16:17:39  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 656 RPM (0x0052) to 696 RPM (0x0057).
+11/11/2026 16:21:13  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 2.000 *BTDC / LOOP (0x8000).
+11/11/2026 16:21:38  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 1.000 *BTDC / LOOP (0x4000).
+11/11/2026 16:22:15  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.500 *BTDC / LOOP (0x2000).
+11/11/2026 16:22:54  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.300 *BTDC / LOOP (0x1333).
+11/11/2026 16:23:50  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.100 *BTDC / LOOP (0x0666).
+11/11/2026 16:24:13  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.300 *BTDC / LOOP (0x1333).
