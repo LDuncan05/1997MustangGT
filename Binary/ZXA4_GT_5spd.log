@@ -66,3 +66,4 @@ Edit Log for ZXA4_GT_5spd.bin created by TunerPro.
 11/11/2026 17:32:58  Scalar:    VS_OL_SH - Force OL MPH changed from 0.0 MPH (0x00) to 127.0 MPH (0xFE).
 11/11/2026 17:33:21  Scalar:    VS_OL_CL - Force OL MPH Hyst changed from 0.0 MPH (0x00) to 120.0 MPH (0xF0).
 11/11/2026 17:33:25  Scalar:    VS_OL_SH - Force OL MPH changed from 0.0 MPH (0x00) to 120.0 MPH (0xF0).
+11/11/2026 18:33:48  Function:  ~FN320A - ECT OL Threshold changed.
