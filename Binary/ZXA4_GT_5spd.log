@@ -60,3 +60,9 @@ Edit Log for ZXA4_GT_5spd.bin created by TunerPro.
 11/11/2026 16:22:54  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.300 *BTDC / LOOP (0x1333).
 11/11/2026 16:23:50  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.100 *BTDC / LOOP (0x0666).
 11/11/2026 16:24:13  Scalar:    SPK_FBS_GAIN - Idle Spark Gain changed from 0.600 *BTDC / LOOP (0x2666) to 0.300 *BTDC / LOOP (0x1333).
+11/11/2026 17:32:00  Scalar:    VS_OL_CL - Force OL MPH Hyst changed from 0.0 MPH (0x00) to 127.0 MPH (0xFE).
+11/11/2026 17:32:06  Scalar:    VS_OL_SH - Force OL MPH changed from 0.0 MPH (0x00) to 127.0 MPH (0xFE).
+11/11/2026 17:32:51  Scalar:    VS_OL_CL - Force OL MPH Hyst changed from 0.0 MPH (0x00) to 127.0 MPH (0xFE).
+11/11/2026 17:32:58  Scalar:    VS_OL_SH - Force OL MPH changed from 0.0 MPH (0x00) to 127.0 MPH (0xFE).
+11/11/2026 17:33:21  Scalar:    VS_OL_CL - Force OL MPH Hyst changed from 0.0 MPH (0x00) to 120.0 MPH (0xF0).
+11/11/2026 17:33:25  Scalar:    VS_OL_SH - Force OL MPH changed from 0.0 MPH (0x00) to 120.0 MPH (0xF0).
