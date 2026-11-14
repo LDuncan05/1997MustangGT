@@ -78,3 +78,4 @@ Edit Log for ZXA4_GT_5spd.bin created by TunerPro.
 11/14/2026 12:24:48  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 696 RPM (0x0057) to 104 RPM (0x000D).
 11/14/2026 12:24:52  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 696 RPM (0x0057) to 1000 RPM (0x007D).
 11/14/2026 12:25:59  Function:  MAF Transfer ADCnts - FN036I / FN036 changed.
+11/14/2026 12:26:24  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 696 RPM (0x0057) to 1496 RPM (0x00BB).
