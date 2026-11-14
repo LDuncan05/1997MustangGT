@@ -68,3 +68,8 @@ Edit Log for ZXA4_GT_5spd.bin created by TunerPro.
 11/11/2026 17:33:25  Scalar:    VS_OL_SH - Force OL MPH changed from 0.0 MPH (0x00) to 120.0 MPH (0xF0).
 11/11/2026 18:33:48  Function:  ~FN320A - ECT OL Threshold changed.
 11/14/2026 12:10:53  Function:  MAF Transfer ADCnts - FN036I / FN036 changed.
+11/14/2026 12:18:51  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 696 RPM (0x0057) to 1000 RPM (0x007D).
+11/14/2026 12:19:26  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 696 RPM (0x0057) to 800 RPM (0x0064).
+11/14/2026 12:20:23  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 696 RPM (0x0057) to 848 RPM (0x006A).
+11/14/2026 12:20:45  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 696 RPM (0x0057) to 1000 RPM (0x007D).
+11/14/2026 12:21:09  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 696 RPM (0x0057) to 648 RPM (0x0051).
