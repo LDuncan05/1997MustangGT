@@ -159,3 +159,10 @@ Edit Log for ZXA4_GT_5spd.bin created by TunerPro.
 11/22/2026 11:39:30  Function:  FN035 - Peak Load Scaling changed.
 11/22/2026 11:57:03  Table:     FN2200 - Borderline Knock (FN2200A) changed.
 11/22/2026 12:31:13  Function:  MAF Transfer ADCnts - FN036I / FN036 changed.
+11/22/2026 12:40:37  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 752 RPM (0x005E) to 848 RPM (0x006A).
+11/22/2026 12:40:50  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 752 RPM (0x005E) to 904 RPM (0x0071).
+11/22/2026 12:41:05  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 752 RPM (0x005E) to 1000 RPM (0x007D).
+11/22/2026 12:41:17  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 752 RPM (0x005E) to 1096 RPM (0x0089).
+11/22/2026 12:41:36  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 752 RPM (0x005E) to 1200 RPM (0x0096).
+11/22/2026 12:42:09  Function:  MAF Transfer ADCnts - FN036I / FN036 changed.
+11/22/2026 12:42:15  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 752 RPM (0x005E) to 752 RPM (0x005E).
