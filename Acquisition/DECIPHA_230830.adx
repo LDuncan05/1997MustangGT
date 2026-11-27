@@ -1,5 +1,5 @@
 <ADXFORMAT version="1.01">
-  <!-- Written 11/22/2026 12:23:32 -->
+  <!-- Written 11/22/2026 13:54:09 -->
   <ADXHEADER>
     <guid>19f28e4c-90d8-4aca-bbb2-b86e27a45e76</guid>
     <flags>0x10000</flags>
@@ -8946,7 +8946,7 @@
     <units>MPH/sec</units>
     <packetoffset>0x53</packetoffset>
     <sizeinbits>16</sizeinbits>
-    <range low="0.000000" high="255.000000" />
+    <range low="0.000000" high="1.000000" />
     <alarms low="0.000000" high="255.000000" />
     <digcount>3</digcount>
     <outputtype>3</outputtype>
