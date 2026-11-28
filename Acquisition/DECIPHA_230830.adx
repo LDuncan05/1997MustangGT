@@ -1,5 +1,5 @@
 <ADXFORMAT version="1.01">
-  <!-- Written 10/17/2026 18:52:05 -->
+  <!-- Written 11/27/2026 20:09:13 -->
   <ADXHEADER>
     <guid>19f28e4c-90d8-4aca-bbb2-b86e27a45e76</guid>
     <flags>0x10000</flags>
@@ -124,9 +124,9 @@
     <ADXMONSERIES linewidth="5" linetype="1" linecolor="0xFF0000" axiscolor="0xFF0000" itemidhash="0x783AEC2A" />
     <ADXMONSERIES linecolor="0xFFFFFF" axiscolor="0xFFFFFF" itemidhash="0xA24EE451" />
     <ADXMONSERIES linetype="2" linecolor="0x0000FF" axiscolor="0x0000FF" itemidhash="0x411AB23B" />
-    <ADXMONSERIES linetype="2" linecolor="0x800080" axiscolor="0x800080" itemidhash="0x165DA60B" />
     <ADXMONSERIES linecolor="0x404080" axiscolor="0x404080" itemidhash="0x834906B5" />
     <ADXMONSERIES linecolor="0x008080" axiscolor="0x008080" itemidhash="0x490E2911" />
+    <ADXMONSERIES linecolor="0x0000FF" axiscolor="0x0000FF" itemidhash="0x960F65FC" />
   </ADXMONITOR>
 
   <ADXLOOKUPTABLE id="LU_AFR" idhash="0x0C49B4C9" title="LU_AFR">
@@ -5751,7 +5751,7 @@
     <units>Lambda</units>
     <packetoffset>0x17</packetoffset>
     <sizeinbits>16</sizeinbits>
-    <range low="0.500000" high="1.523000" />
+    <range low="0.700000" high="1.100000" />
     <alarms low="0.000000" high="255.000000" />
     <digcount>3</digcount>
     <outputtype>3</outputtype>
@@ -6363,7 +6363,7 @@
     <units>lbs/min</units>
     <packetoffset>0x07</packetoffset>
     <sizeinbits>16</sizeinbits>
-    <range low="0.000000" high="15.000000" />
+    <range low="0.000000" high="50.000000" />
     <alarms low="0.250000" high="60.000000" />
     <digcount>3</digcount>
     <outputtype>3</outputtype>
@@ -7536,7 +7536,7 @@
     <units>volts</units>
     <packetoffset>0x1D</packetoffset>
     <sizeinbits>16</sizeinbits>
-    <range low="0.000000" high="1.000000" />
+    <range low="2.400000" high="3.000000" />
     <alarms low="0.100000" high="0.800000" />
     <digcount>3</digcount>
     <outputtype>3</outputtype>
@@ -7580,7 +7580,7 @@
     <units>Mvolts</units>
     <packetoffset>0x1D</packetoffset>
     <sizeinbits>16</sizeinbits>
-    <range low="0.000000" high="1024.000000" />
+    <range low="0.000000" high="100.000000" />
     <alarms low="0.100000" high="0.750000" />
     <digcount>0</digcount>
     <outputtype>3</outputtype>
@@ -7900,7 +7900,7 @@
     <units>LAMBSE</units>
     <packetoffset>0x19</packetoffset>
     <sizeinbits>16</sizeinbits>
-    <range low="0.000000" high="2.000000" />
+    <range low="0.700000" high="1.100000" />
     <alarms low="0.700000" high="1.200000" />
     <digcount>3</digcount>
     <outputtype>3</outputtype>
@@ -8439,7 +8439,7 @@
     <units>HP</units>
     <packetoffset>0x200</packetoffset>
     <sizeinbits>16</sizeinbits>
-    <range low="0.000000" high="650.000000" />
+    <range low="0.000000" high="300.000000" />
     <alarms low="0.000000" high="650.000000" />
     <digcount>0</digcount>
     <outputtype>3</outputtype>
@@ -8486,7 +8486,7 @@
     <units>ft lbs</units>
     <packetoffset>0x200</packetoffset>
     <sizeinbits>16</sizeinbits>
-    <range low="0.000000" high="650.000000" />
+    <range low="0.000000" high="400.000000" />
     <alarms low="0.000000" high="650.000000" />
     <digcount>0</digcount>
     <outputtype>3</outputtype>
@@ -8945,7 +8945,7 @@
     <units>MPH/sec</units>
     <packetoffset>0x53</packetoffset>
     <sizeinbits>16</sizeinbits>
-    <range low="0.000000" high="255.000000" />
+    <range low="0.000000" high="1.000000" />
     <alarms low="0.000000" high="255.000000" />
     <digcount>3</digcount>
     <outputtype>3</outputtype>
