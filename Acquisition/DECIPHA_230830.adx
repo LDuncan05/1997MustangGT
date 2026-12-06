@@ -1,5 +1,5 @@
 <ADXFORMAT version="1.01">
-  <!-- Written 11/27/2026 20:09:13 -->
+  <!-- Written 11/28/2026 16:53:03 -->
   <ADXHEADER>
     <guid>19f28e4c-90d8-4aca-bbb2-b86e27a45e76</guid>
     <flags>0x10000</flags>
@@ -146,10 +146,9 @@
     <plotoutlinecolor>0x00FFFFFF</plotoutlinecolor>
     <titlecolor>0x00FFFFFF</titlecolor>
     <timeaxiscolor>0x00FFFFFF</timeaxiscolor>
-    <entrycount>4</entrycount>
+    <entrycount>3</entrycount>
     <ADXMONSERIES linewidth="3" linetype="2" linecolor="0x0000FF" axiscolor="0x0000FF" itemidhash="0x07F07143" />
     <ADXMONSERIES linecolor="0x00FF00" axiscolor="0x00FF00" itemidhash="0xA6061F99" />
-    <ADXMONSERIES linewidth="5" linetype="4" linecolor="0xFFFFFF" axiscolor="0xFFFFFF" itemidhash="0x417AF2FB" />
     <ADXMONSERIES linetype="1" linecolor="0x0080FF" axiscolor="0x0080FF" itemidhash="0xC0C240F4" />
   </ADXMONITOR>
 

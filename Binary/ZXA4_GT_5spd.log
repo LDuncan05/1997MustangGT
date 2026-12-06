@@ -200,3 +200,6 @@ Edit Log for ZXA4_GT_5spd.bin created by TunerPro.
 11/22/2026 13:03:16  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 752 RPM (0x005E) to 752 RPM (0x005E).
 11/22/2026 13:03:44  Scalar:    ~IS_NUBASE - NEUTRAL IDLE RPM (NUBASE) changed from 752 RPM (0x005E) to 696 RPM (0x0057).
 11/27/2026 15:46:52  Function:  ~FN320A - ECT OL Threshold changed.
+12/06/2026 13:44:12  Scalar:    HEGO_CONFIG - # of Rear Hegos Present changed from 2 SW (0x02) to 0 SW (0x00).
+12/06/2026 13:46:50  Flag:      HEATER_HP22 - Hego 4 Rear Heater Present changed from Set to Not Set..
+12/06/2026 13:46:53  Flag:      HEATER_HP12 - Hego 3 Rear Heater Present changed from Set to Not Set..
